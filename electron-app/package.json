@@ -5,7 +5,7 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "electron": "^45.7.0",
+    "electron": "^45.8.2",
     "eslint": "^10.17.0",
     "eslint-config-imperium": "^5.2.0",
     "typescript": "^6.0.3"
