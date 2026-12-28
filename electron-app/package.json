@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "discord-api-types": "^0.38.64",
-    "discord.js": "^14.28.1"
+    "discord.js": "^14.29.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
